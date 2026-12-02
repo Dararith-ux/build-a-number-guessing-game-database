@@ -29,7 +29,7 @@ read -r GUESS
 
 while true
 do
-  if [[ ! $GUESS =~ ^[0-9]+$ ]]
+  if [[ ! $GUESS =~ ^-?[0-9]+$ ]]
   then
     echo "That is not an integer, guess again:"
   elif (( 10#$GUESS > SECRET_NUMBER ))
