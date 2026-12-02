@@ -7,7 +7,7 @@ SECRET_NUMBER=$((RANDOM % 1000 + 1))
 NUMBER_OF_GUESSES=0
 
 echo "Enter your username:"
-read USERNAME
+read -r USERNAME
 
 USER_ID=$($PSQL "SELECT user_id FROM users WHERE username='$USERNAME'")
 
@@ -25,7 +25,7 @@ else
 fi
 
 echo "Guess the secret number between 1 and 1000:"
-read GUESS
+read -r GUESS
 
 while true
 do
@@ -49,5 +49,5 @@ do
     break
   fi
 
-  read GUESS
+  read -r GUESS
 done
