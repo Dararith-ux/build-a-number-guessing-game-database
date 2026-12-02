@@ -1,4 +1,3 @@
-
 #!/bin/bash
 
 PSQL="psql --username=freecodecamp --dbname=number_guess -t -A -q -c"
